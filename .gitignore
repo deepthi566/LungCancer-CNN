@@ -1,2 +1,5 @@
 lung_cancer_cnn_model.h5
 __pycache__/
+*.h5
+*.keras
+models/
